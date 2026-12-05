@@ -92,10 +92,6 @@ QR-Code-Generator/
 5. The image is saved in the folder containing `main.py`.
 6. The terminal displays the location of the saved file.
 
-## 🤝 Contributing
-
-Suggestions and improvements are welcome. Feel free to fork this repository, make your changes, and open a pull request.
-
 ## 👨‍💻 Author
 
 **Sankethks27** — [GitHub Profile](https://github.com/Sankethks27)
